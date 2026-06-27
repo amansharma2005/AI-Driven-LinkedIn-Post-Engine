@@ -1,0 +1,12 @@
+# Core dependencies
+requests>=2.31.0
+python-dotenv>=1.0.0
+Pillow>=10.0.0
+
+# RSS / XML parsing (stdlib, listed for documentation)
+# xml.etree.ElementTree — included in Python stdlib
+
+# HTTP / networking (stdlib, listed for documentation)
+# urllib — included in Python stdlib
+# ssl — included in Python stdlib
+# json — included in Python stdlib

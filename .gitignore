@@ -1,0 +1,86 @@
+# General
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.dist-info/
+*.egg
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Node / npm
+node_modules/
+package-lock.json
+npm-debug.log
+
+# Build / compiled assets
+carousel-routine/node_modules/
+carousel-routine/dist/
+carousel-routine/temp/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Generated output directories
+daily-linkedin-posts/
+output/
+sample-outputs/
+carousel-routine/output/
+
+# Secrets / configuration
+.env
+
+# IDE / editor specific
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.gemini/
+
+# OS generated files
+Desktop.ini
+
+# ── Generated data (fetched/built each run) ──
+ai_news_data.json
+reddit_data.json
+carousel_data.json
+infographic_data.json
+
+# ── Generated post text / HTML / assets ──
+linkedin_posts_*.txt
+linkedin_posts_*.html
+linkedin_posts_*.pdf
+linkedin_posts_today.txt
+performance_posts_*.txt
+linkedin-infographic.html
+linkedin-infographic-*.png
+linkedin-performance-infographic.html
+
+# ── Runtime state / logs ──
+carousel-hook-log.json
+infographic-run-log.json
+performance-run-log.json
+
+# ── Debug / scratch files ──
+reddit_debug_body.html
+help.txt
+modal_buttons.json
+*_screenshot.png
+current_state.png
+slack_downloads/
+
+# ── Whitelist: README example assets (override *.png, *.pdf above) ──
+!docs/examples/**
